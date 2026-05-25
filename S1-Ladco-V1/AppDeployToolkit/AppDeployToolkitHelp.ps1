@@ -1,4 +1,4 @@
-﻿<#
+<#
 .SYNOPSIS
 
 PSApppDeployToolkit - Displays a graphical console to browse the help for the App Deployment Toolkit functions.
