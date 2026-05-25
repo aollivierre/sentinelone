@@ -1,4 +1,4 @@
-﻿<#
+<#
 .SYNOPSIS
 
 PSAppDeployToolkit - Provides the ability to extend and customise the toolkit by adding your own functions that can be re-used.

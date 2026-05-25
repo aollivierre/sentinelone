@@ -1,4 +1,4 @@
-﻿<#
+<#
 .SYNOPSIS
 
 PSAppDeployToolkit - This script contains the PSADT core runtime and functions using by a Deploy-Application.ps1 script.
